@@ -1,0 +1,6 @@
+@ComicCollection_HostAddress = http://localhost:5168
+
+GET {{ComicCollection_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

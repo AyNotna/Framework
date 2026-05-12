@@ -1,0 +1,107 @@
+2026-04-16 22:07:19.843 +03:00 [INF] Now listening on: http://localhost:5168
+2026-04-16 22:07:19.876 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-16 22:07:19.877 +03:00 [INF] Hosting environment: Development
+2026-04-16 22:07:19.878 +03:00 [INF] Content root path: D:\ComicCollection
+2026-04-16 22:07:53.823 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5168/ - null null
+2026-04-16 22:07:53.845 +03:00 [INF] Request 0HNKRTDR564JN:00000001: GET / - Body: 
+2026-04-16 22:07:53.848 +03:00 [INF] Performance 0HNKRTDR564JN:00000001: GET / executed in 0 ms
+2026-04-16 22:07:53.850 +03:00 [INF] Response 0HNKRTDR564JN:00000001: Status 404 - Body: 
+2026-04-16 22:07:53.853 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5168/ - 404 0 null 31.7515ms
+2026-04-16 22:07:53.865 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5168/, Response status code: 404
+2026-04-16 22:07:55.241 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5168/ - null null
+2026-04-16 22:07:55.244 +03:00 [INF] Request 0HNKRTDR564JN:00000002: GET / - Body: 
+2026-04-16 22:07:55.245 +03:00 [INF] Performance 0HNKRTDR564JN:00000002: GET / executed in 0 ms
+2026-04-16 22:07:55.247 +03:00 [INF] Response 0HNKRTDR564JN:00000002: Status 404 - Body: 
+2026-04-16 22:07:55.248 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5168/ - 404 0 null 7.5833ms
+2026-04-16 22:07:55.250 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5168/, Response status code: 404
+2026-04-16 22:07:55.804 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5168/ - null null
+2026-04-16 22:07:55.807 +03:00 [INF] Request 0HNKRTDR564JN:00000003: GET / - Body: 
+2026-04-16 22:07:55.808 +03:00 [INF] Performance 0HNKRTDR564JN:00000003: GET / executed in 0 ms
+2026-04-16 22:07:55.810 +03:00 [INF] Response 0HNKRTDR564JN:00000003: Status 404 - Body: 
+2026-04-16 22:07:55.811 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5168/ - 404 0 null 6.4421ms
+2026-04-16 22:07:55.812 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5168/, Response status code: 404
+2026-04-16 22:07:56.282 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5168/ - null null
+2026-04-16 22:07:56.284 +03:00 [INF] Request 0HNKRTDR564JN:00000004: GET / - Body: 
+2026-04-16 22:07:56.286 +03:00 [INF] Performance 0HNKRTDR564JN:00000004: GET / executed in 0 ms
+2026-04-16 22:07:56.288 +03:00 [INF] Response 0HNKRTDR564JN:00000004: Status 404 - Body: 
+2026-04-16 22:07:56.289 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5168/ - 404 0 null 7.1021ms
+2026-04-16 22:07:56.291 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5168/, Response status code: 404
+2026-04-16 22:08:02.957 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5168/ - null null
+2026-04-16 22:08:02.961 +03:00 [INF] Request 0HNKRTDR564JN:00000005: GET / - Body: 
+2026-04-16 22:08:02.963 +03:00 [INF] Performance 0HNKRTDR564JN:00000005: GET / executed in 0 ms
+2026-04-16 22:08:02.965 +03:00 [INF] Response 0HNKRTDR564JN:00000005: Status 404 - Body: 
+2026-04-16 22:08:02.966 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5168/ - 404 0 null 8.2601ms
+2026-04-16 22:08:02.969 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5168/, Response status code: 404
+2026-04-16 22:10:37.053 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5168/api/items - application/json 71
+2026-04-16 22:10:37.059 +03:00 [INF] Request 0HNKRTDR564JP:00000001: POST /api/items - Body: {
+    "price":  20.5,
+    "title":  "Watchmen",
+    "year":  1986
+}
+2026-04-16 22:10:37.061 +03:00 [INF] Executing endpoint 'ComicCollection.Controllers.ComicsController.Create (ComicCollection)'
+2026-04-16 22:10:37.081 +03:00 [INF] Route matched with {action = "Create", controller = "Comics"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create(ComicCollection.Models.CreateComicBookDto) on controller ComicCollection.Controllers.ComicsController (ComicCollection).
+2026-04-16 22:10:37.128 +03:00 [INF] Executing CreatedAtActionResult, writing value of type 'ComicCollection.Models.ComicBook'.
+2026-04-16 22:10:37.149 +03:00 [INF] Executed action ComicCollection.Controllers.ComicsController.Create (ComicCollection) in 65.053ms
+2026-04-16 22:10:37.150 +03:00 [INF] Executed endpoint 'ComicCollection.Controllers.ComicsController.Create (ComicCollection)'
+2026-04-16 22:10:37.151 +03:00 [INF] Performance 0HNKRTDR564JP:00000001: POST /api/items executed in 90 ms
+2026-04-16 22:10:37.152 +03:00 [INF] Response 0HNKRTDR564JP:00000001: Status 201 - Body: {"id":2,"title":"Watchmen","year":1986,"price":20.5}
+2026-04-16 22:10:37.153 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5168/api/items - 201 null application/json; charset=utf-8 99.5395ms
+2026-04-16 22:11:07.927 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5168/api/items - null null
+2026-04-16 22:11:07.929 +03:00 [INF] Request 0HNKRTDR564JP:00000002: GET /api/items - Body: 
+2026-04-16 22:11:07.931 +03:00 [INF] Executing endpoint 'ComicCollection.Controllers.ComicsController.GetAll (ComicCollection)'
+2026-04-16 22:11:07.934 +03:00 [INF] Route matched with {action = "GetAll", controller = "Comics"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ComicCollection.Controllers.ComicsController (ComicCollection).
+2026-04-16 22:11:07.936 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+OrderedIterator`2[[ComicCollection.Models.ComicBook, ComicCollection, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-16 22:11:07.941 +03:00 [INF] Executed action ComicCollection.Controllers.ComicsController.GetAll (ComicCollection) in 6.4425ms
+2026-04-16 22:11:07.942 +03:00 [INF] Executed endpoint 'ComicCollection.Controllers.ComicsController.GetAll (ComicCollection)'
+2026-04-16 22:11:07.943 +03:00 [INF] Performance 0HNKRTDR564JP:00000002: GET /api/items executed in 12 ms
+2026-04-16 22:11:07.945 +03:00 [INF] Response 0HNKRTDR564JP:00000002: Status 200 - Body: [{"id":2,"title":"Watchmen","year":1986,"price":20.5}]
+2026-04-16 22:11:07.946 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5168/api/items - 200 null application/json; charset=utf-8 18.8073ms
+2026-04-16 22:11:27.878 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5168/api/items - application/json 71
+2026-04-16 22:11:27.881 +03:00 [INF] Request 0HNKRTDR564JP:00000003: POST /api/items - Body: {
+    "price":  20.5,
+    "title":  "Watchmen",
+    "year":  1986
+}
+2026-04-16 22:11:27.883 +03:00 [INF] Executing endpoint 'ComicCollection.Controllers.ComicsController.Create (ComicCollection)'
+2026-04-16 22:11:27.884 +03:00 [INF] Route matched with {action = "Create", controller = "Comics"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create(ComicCollection.Models.CreateComicBookDto) on controller ComicCollection.Controllers.ComicsController (ComicCollection).
+2026-04-16 22:11:27.887 +03:00 [INF] Executing CreatedAtActionResult, writing value of type 'ComicCollection.Models.ComicBook'.
+2026-04-16 22:11:27.888 +03:00 [INF] Executed action ComicCollection.Controllers.ComicsController.Create (ComicCollection) in 1.8919ms
+2026-04-16 22:11:27.889 +03:00 [INF] Executed endpoint 'ComicCollection.Controllers.ComicsController.Create (ComicCollection)'
+2026-04-16 22:11:27.890 +03:00 [INF] Performance 0HNKRTDR564JP:00000003: POST /api/items executed in 7 ms
+2026-04-16 22:11:27.891 +03:00 [INF] Response 0HNKRTDR564JP:00000003: Status 201 - Body: {"id":3,"title":"Watchmen","year":1986,"price":20.5}
+2026-04-16 22:11:27.893 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5168/api/items - 201 null application/json; charset=utf-8 15.373ms
+2026-04-16 22:11:39.509 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5168/api/items - null null
+2026-04-16 22:11:39.512 +03:00 [INF] Request 0HNKRTDR564JP:00000004: GET /api/items - Body: 
+2026-04-16 22:11:39.512 +03:00 [INF] Executing endpoint 'ComicCollection.Controllers.ComicsController.GetAll (ComicCollection)'
+2026-04-16 22:11:39.514 +03:00 [INF] Route matched with {action = "GetAll", controller = "Comics"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ComicCollection.Controllers.ComicsController (ComicCollection).
+2026-04-16 22:11:39.516 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+OrderedIterator`2[[ComicCollection.Models.ComicBook, ComicCollection, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-16 22:11:39.517 +03:00 [INF] Executed action ComicCollection.Controllers.ComicsController.GetAll (ComicCollection) in 1.3008ms
+2026-04-16 22:11:39.517 +03:00 [INF] Executed endpoint 'ComicCollection.Controllers.ComicsController.GetAll (ComicCollection)'
+2026-04-16 22:11:39.518 +03:00 [INF] Performance 0HNKRTDR564JP:00000004: GET /api/items executed in 5 ms
+2026-04-16 22:11:39.519 +03:00 [INF] Response 0HNKRTDR564JP:00000004: Status 200 - Body: [{"id":2,"title":"Watchmen","year":1986,"price":20.5},{"id":3,"title":"Watchmen","year":1986,"price":20.5}]
+2026-04-16 22:11:39.520 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5168/api/items - 200 null application/json; charset=utf-8 10.9057ms
+2026-04-16 22:11:55.329 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5168/api/items/999 - null null
+2026-04-16 22:11:55.331 +03:00 [INF] Request 0HNKRTDR564JP:00000005: GET /api/items/999 - Body: 
+2026-04-16 22:11:55.332 +03:00 [INF] Executing endpoint 'ComicCollection.Controllers.ComicsController.GetById (ComicCollection)'
+2026-04-16 22:11:55.334 +03:00 [INF] Route matched with {action = "GetById", controller = "Comics"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetById(Int32) on controller ComicCollection.Controllers.ComicsController (ComicCollection).
+2026-04-16 22:11:55.337 +03:00 [INF] Executing NotFoundObjectResult, writing value of type 'ComicCollection.Models.ErrorResponse'.
+2026-04-16 22:11:55.338 +03:00 [INF] Executed action ComicCollection.Controllers.ComicsController.GetById (ComicCollection) in 2.7664ms
+2026-04-16 22:11:55.339 +03:00 [INF] Executed endpoint 'ComicCollection.Controllers.ComicsController.GetById (ComicCollection)'
+2026-04-16 22:11:55.340 +03:00 [INF] Performance 0HNKRTDR564JP:00000005: GET /api/items/999 executed in 8 ms
+2026-04-16 22:11:55.341 +03:00 [INF] Response 0HNKRTDR564JP:00000005: Status 404 - Body: {"errorCode":"NOT_FOUND","message":"Comic book with id 999 not found","requestId":"0HNKRTDR564JP:00000005"}
+2026-04-16 22:11:55.342 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5168/api/items/999 - 404 null application/json; charset=utf-8 13.7505ms
+2026-04-16 22:12:07.038 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5168/api/items - application/json 62
+2026-04-16 22:12:07.040 +03:00 [INF] Request 0HNKRTDR564JP:00000006: POST /api/items - Body: {
+    "price":  -10,
+    "title":  "",
+    "year":  1800
+}
+2026-04-16 22:12:07.041 +03:00 [INF] Executing endpoint 'ComicCollection.Controllers.ComicsController.Create (ComicCollection)'
+2026-04-16 22:12:07.042 +03:00 [INF] Route matched with {action = "Create", controller = "Comics"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create(ComicCollection.Models.CreateComicBookDto) on controller ComicCollection.Controllers.ComicsController (ComicCollection).
+2026-04-16 22:12:07.043 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'ComicCollection.Models.ErrorResponse'.
+2026-04-16 22:12:07.044 +03:00 [INF] Executed action ComicCollection.Controllers.ComicsController.Create (ComicCollection) in 0.9617ms
+2026-04-16 22:12:07.045 +03:00 [INF] Executed endpoint 'ComicCollection.Controllers.ComicsController.Create (ComicCollection)'
+2026-04-16 22:12:07.045 +03:00 [INF] Performance 0HNKRTDR564JP:00000006: POST /api/items executed in 4 ms
+2026-04-16 22:12:07.046 +03:00 [INF] Response 0HNKRTDR564JP:00000006: Status 400 - Body: {"errorCode":"VALIDATION_ERROR","message":"Title is required; Year must be >= 1900; Price must be non-negative","requestId":"0HNKRTDR564JP:00000006"}
+2026-04-16 22:12:07.047 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5168/api/items - 400 null application/json; charset=utf-8 9.1989ms
+2026-04-16 22:13:37.863 +03:00 [INF] Application is shutting down...
